@@ -1,0 +1,6 @@
+{
+  "name": "DocuShrink - Merge & Compress PDF / Images",
+  "description": "Fast drag-and-drop tool to merge multiple PDFs or images into a single compressed PDF, and compress any file down to a user-defined threshold with responsive mobile-first UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
